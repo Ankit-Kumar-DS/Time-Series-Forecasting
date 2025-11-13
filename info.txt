@@ -1,0 +1,1 @@
+Through this project we will try to Forecast Brand Prescription using Auto Regression (AR), Moving Average (MA), ARMA, ARIMA to model impact of trend, and SARIMA to model the impact of both trend and seasonality.
